@@ -1,0 +1,4 @@
+download 2 files
+install pyqt5 in conda environment
+download and install  qtdesigner software
+open .ui file in qt designer to edit this
