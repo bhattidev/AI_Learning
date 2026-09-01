@@ -1,0 +1,259 @@
+Assignment: Industrial Data Visualization Using Matplotlib
+
+Subject: Python for Data Science / Machine Learning
+Topic: Matplotlib — Plotting, Markers, Lines, Labels & Pyplot
+Difficulty: Intermediate → Industry Level
+Submission: .py file + generated charts + short report
+Recommended Tools: Python, Matplotlib, NumPy/Pandas
+
+Business Scenario
+
+You are working as a Data Analyst / Machine Learning Engineer for a manufacturing company.
+
+The company collects production data from an automated manufacturing line. Management wants a visualization dashboard to understand:
+
+Production performance
+Machine efficiency
+Defect rates
+Temperature behavior
+Production trends
+
+Your task is to use Matplotlib to create professional visualizations from the provided data.
+
+===========================================================
+Part 1 — Production Trend Analysis 
+Use the following production data:
+import matplotlib.pyplot as plt
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+production = [1200, 1350, 1280, 1500, 1600, 1550, 1700]
+
+Task
+Create a line chart showing production for each day.
+
+Requirements:
+Use plt.plot()
+Use suitable markers.
+Add an appropriate line style.
+Add an X-axis label.
+Add a Y-axis label.
+Add a meaningful title.
+Display grid lines.
+Display the chart using plt.show().
+Expected Business Question
+
+On which day was production highest?
+===========================================================
+Part 2 — Machine Temperature Monitoring
+
+The manufacturing machine has a temperature sensor.
+hours = [9, 10, 11, 12, 13, 14, 15, 16, 17]
+temperature = [65, 68, 72, 75, 79, 82, 85, 81, 76]
+Create a line chart showing machine temperature throughout the working day.
+
+Requirements
+Use a line plot.
+Use circular markers.
+Add a title.
+Add X and Y labels.
+Enable grid.
+Make the chart easy to understand.
+Business Rule
+
+The machine should ideally remain below:
+80°C
+Challenge
+Identify the hours where the machine exceeded the recommended temperature.
+===========================================================
+Part 3 — Production vs Defective Products
+
+The quality-control department provides:
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+total_products = [1200, 1350, 1280, 1500, 1600, 1550, 1700]
+defective_products = [35, 42, 30, 55, 48, 60, 45]
+
+Create a visualization comparing:
+
+Total production
+Defective products
+Requirements
+
+Use two lines on the same graph.
+
+The graph must contain:
+
+Two different markers
+Two different line styles
+Legend
+Title
+X-axis label
+Y-axis label
+Grid
+Business Question
+
+Which day had the highest number of defective products?
+===========================================================
+Part 4 — Product Quality Analysis
+
+Calculate the defect percentage for every day.
+
+Use:
+
+Defect Percentage =
+(Defective Products / Total Products) × 100
+
+Create a line graph showing the defect percentage.
+
+Requirements
+
+The graph must contain:
+
+Markers
+Appropriate line
+Title
+X-axis label
+Y-axis label
+Grid
+Challenge
+
+Determine:
+
+Day with the highest defect percentage
+Day with the lowest defect percentage
+Average defect percentage
+===========================================================
+Part 5 — Industrial Performance Comparison
+
+The company has three production machines.
+
+machines = ["Machine A", "Machine B", "Machine C"]
+production = [8500, 9200, 7800]
+
+Create a suitable visualization to compare the production of the three machines.
+
+Requirements
+
+Although the assignment focuses on Matplotlib plotting fundamentals, you should decide which visualization is most appropriate for comparing separate categories.
+
+Your chart must have:
+
+Meaningful title
+X-axis label
+Y-axis label
+Appropriate markers/lines if applicable
+Readable machine names
+Business Question
+
+Which machine has the highest production output?
+===========================================================
+Part 6 — Professional Plot Styling
+
+Take any one graph from Parts 1–5 and improve its presentation.
+
+Your final visualization should include:
+
+Meaningful title
+X-axis label
+Y-axis label
+Legend where necessary
+Grid
+Markers
+Appropriate line style
+Readable tick labels
+Proper figure size
+
+For example:
+
+plt.figure(figsize=(10, 6))
+
+The graph should look suitable for presentation to a company manager or client.
+===========================================================
+Part 7 — Real-World Visualization Problem
+
+A machine monitoring system records the following data:
+
+time = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+machine_speed = [40, 45, 48, 52, 55, 58, 60, 59, 55, 50]
+temperature = [60, 62, 65, 68, 72, 76, 80, 83, 81, 78]
+
+Create a visualization that helps an engineer understand the relationship between:
+
+Machine speed
+Temperature
+Requirements
+
+Create a professional plot containing both datasets.
+
+Include:
+
+Appropriate markers
+Different line styles
+Legend
+Title
+X-axis label
+Y-axis label
+Grid
+Engineering Question
+
+Does temperature appear to increase as machine speed increases?
+
+Explain your observation in 3–5 sentences.
+===========================================================
+Part 8 — Error Detection Challenge
+
+The following code is intended to generate a production graph:
+
+import matplotlib.pyplot as plt
+
+days = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+production = [1000, 1200, 1150, 1400, 1350]
+
+plt.plot(days production)
+plt.title("Weekly Production")
+plt.xlabel("Days")
+plt.ylabel("Production")
+plt.show
+Tasks
+Identify all errors.
+Correct the code.
+Explain why each error occurred.
+===========================================================
+Part 9 — Mini Industrial Project 
+
+Create a Machine Production Monitoring Report using Matplotlib.
+
+Use:
+
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+production = [1200, 1350, 1280, 1500, 1600, 1550, 1700]
+defects = [35, 42, 30, 55, 48, 60, 45]
+temperature = [65, 68, 72, 75, 79, 82, 85, 81, 76]
+
+Create at least 3 professional charts.
+
+Chart 1 — Production Trend
+
+Show production over the week.
+
+Chart 2 — Defect Analysis
+
+Show defective products over the week.
+
+Chart 3 — Machine Temperature
+
+Show machine temperature.
+===========================================================
+Final Report
+
+Students must submit:
+
+1. Python File
+matplotlib_assignment.py
+2. Output Folder
+outputs/
+│
+├── production_trend.png
+├── defect_analysis.png
+├── temperature_analysis.png
+└── machine_performance.png
+3. Report
+industrial_visualization_report.pdf
